@@ -1,0 +1,1 @@
+INDEX VERSION 1.134+C:\Users\kike\Desktop\1ºDAM_ED\Cadena\.metadata\.plugins\org.eclipse.jdt.core
